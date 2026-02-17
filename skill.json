@@ -1,0 +1,21 @@
+{
+  "name": "legion-commander",
+  "version": "1.0.0",
+  "type": "skill",
+  "entry": "index.js",
+  "cli": "bin/legion.js",
+  "capabilities": [
+    "spawn-agents",
+    "assign-tasks",
+    "monitor-agents",
+    "auto-heal",
+    "parallel-execution"
+  ],
+  "permissions": [
+    "sessions:spawn",
+    "sessions:kill",
+    "sessions:list",
+    "filesystem:read",
+    "filesystem:write"
+  ]
+}
